@@ -2,13 +2,127 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="carimbo-verificacao" content="c4383b42b8de23bd7e1a05fa">
-  <title>Enriquecímetro</title>
-  <link rel="canonical" href="https://iosbilario.github.io/enriquecimetro/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script>location.replace("/enriquecimetro/");</script>
+  <title>Enriquecímetro — patrimônio declarado pelos candidatos</title>
+  <meta name="description" content="A evolução do patrimônio declarado pelos candidatos brasileiros à Justiça Eleitoral, com dados oficiais do TSE e metodologia aberta.">
+  <meta name="carimbo-verificacao" content="c4383b42b8de23bd7e1a05fa">
+  <link rel="canonical" href="https://iosbilario.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Enriquecímetro">
+  <meta property="og:description" content="A evolução do patrimônio declarado pelos candidatos brasileiros. Mostramos os números. Não presumimos a origem.">
+  <meta property="og:url" content="https://iosbilario.github.io/">
+  <meta property="og:image" content="https://iosbilario.github.io/enriquecimetro/public/assets/og.png">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://iosbilario.github.io/#org",
+        "name": "Enriquecímetro",
+        "url": "https://iosbilario.github.io/",
+        "logo": "https://iosbilario.github.io/enriquecimetro/public/assets/og.png",
+        "description": "Projeto independente, apartidário e de código aberto de transparência eleitoral, feito no Brasil.",
+        "areaServed": {"@type": "Country", "name": "Brasil"},
+        "sameAs": ["https://github.com/iosbilario/enriquecimetro"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Enriquecímetro",
+        "url": "https://iosbilario.github.io/",
+        "publisher": {"@id": "https://iosbilario.github.io/#org"},
+        "inLanguage": "pt-BR"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg:#faf9f6; --card:#fff; --ink:#1a1a1a; --soft:#514e48; --faint:#6b675f;
+      --line:#e4e1da; --accent:#1f4e79; --accent-soft:#eaf1f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#14161a; --card:#1c1f25; --ink:#eceae5; --soft:#b3afa7;
+              --faint:#98948c; --line:#2b2f36; --accent:#7aa9d4; --accent-soft:#1e2836; }
+    }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--bg); color:var(--ink); line-height:1.6;
+           font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif }
+    .wrap { max-width:760px; margin:0 auto; padding:0 20px }
+    .skip { position:absolute; left:-9999px; background:var(--accent); color:#fff;
+            padding:8px 14px; border-radius:8px }
+    .skip:focus { left:12px; top:12px }
+    header { padding:64px 0 8px; text-align:center }
+    h1 { font-family:Georgia,serif; font-size:clamp(2.2rem,7vw,3.4rem); margin:0 0 8px;
+         letter-spacing:-.02em }
+    .tagline { color:var(--soft); font-size:1.15rem; margin:0 }
+    .principle { color:var(--faint); font-style:italic; margin:6px 0 0 }
+    .cta { display:inline-block; margin:28px auto 8px; background:var(--accent); color:#fff;
+           text-decoration:none; padding:14px 34px; border-radius:12px; font-weight:700;
+           font-size:1.05rem }
+    .cta:focus-visible { outline:3px solid var(--faint); outline-offset:3px }
+    main { padding-bottom:40px }
+    h2 { font-family:Georgia,serif; font-size:1.3rem; margin:34px 0 8px }
+    p, li { color:var(--soft); font-size:.98rem }
+    a { color:var(--accent) }
+    .links { display:flex; gap:14px; flex-wrap:wrap; padding:0; list-style:none }
+    .links li { background:var(--card); border:1px solid var(--line); border-radius:10px }
+    .links a { display:block; padding:10px 16px; text-decoration:none; font-weight:600 }
+    footer { border-top:1px solid var(--line); color:var(--faint); font-size:.85rem;
+             padding:22px 0 40px; margin-top:30px }
+  </style>
 </head>
 <body>
-  <p>Redirecionando para o <a href="/enriquecimetro/">Enriquecímetro</a>…</p>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <div class="wrap">
+      <h1>Enriquecímetro</h1>
+      <p class="tagline">A evolução do patrimônio declarado pelos candidatos brasileiros</p>
+      <p class="principle">Mostramos os números. Não presumimos a origem.</p>
+      <a class="cta" href="/enriquecimetro/">Abrir o Enriquecímetro →</a>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap">
+    <h2>O que é</h2>
+    <p>O Enriquecímetro é um projeto brasileiro, gratuito, apartidário e de código aberto que
+      organiza uma informação que já é pública: as declarações de bens que todo candidato entrega
+      à Justiça Eleitoral no registro da candidatura. O site compara o patrimônio declarado pelos
+      mesmos candidatos entre as eleições de 2022 e 2026 e apresenta a variação nominal, a variação
+      percentual e o multiplicador de cada caso, com busca, filtros por estado, cargo e partido, e
+      páginas individuais com a lista completa de bens declarados.</p>
+
+    <h2>De onde vêm os dados</h2>
+    <p>Exclusivamente do Portal de Dados Abertos do Tribunal Superior Eleitoral (TSE), a fonte
+      oficial da Justiça Eleitoral. Um robô público baixa os arquivos oficiais todos os dias,
+      recalcula os totais e publica os resultados com carimbo de data. Nenhuma estimativa de
+      mercado é feita: os valores são sempre os declarados pelos próprios candidatos. Identificadores
+      pessoais, como CPF, nunca são publicados — uma validação automática bloqueia qualquer
+      vazamento antes da publicação.</p>
+
+    <h2>O que o projeto não faz</h2>
+    <p>O Enriquecímetro não investiga, não acusa e não classifica variações como lícitas ou
+      ilícitas. Uma variação patrimonial elevada, por si só, não representa evidência de
+      irregularidade. A metodologia é idêntica para todos os candidatos, partidos, estados e
+      cargos, e pode ser auditada por qualquer pessoa no repositório aberto.</p>
+
+    <h2>Explore</h2>
+    <ul class="links">
+      <li><a href="/enriquecimetro/">Buscar candidatos e rankings</a></li>
+      <li><a href="/enriquecimetro/methodology.html">Metodologia completa</a></li>
+      <li><a href="/enriquecimetro/dados.html">Dados abertos (JSON)</a></li>
+      <li><a href="https://github.com/iosbilario/enriquecimetro" rel="noopener">Código no GitHub</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Projeto independente feito no Brasil, sem vínculo com o TSE. Não apoia candidatos nem
+        recomenda voto. Código sob licença MIT; dados públicos do Tribunal Superior Eleitoral.</p>
+    </div>
+  </footer>
 </body>
 </html>

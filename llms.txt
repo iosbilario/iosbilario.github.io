@@ -1,0 +1,22 @@
+# Enriquecímetro
+
+> A evolução do patrimônio declarado pelos candidatos brasileiros. Site
+> gratuito, apartidário e de código aberto que compara o patrimônio declarado
+> à Justiça Eleitoral entre as eleições de 2022 e 2026, usando exclusivamente
+> dados oficiais do TSE (Portal de Dados Abertos). Princípio editorial:
+> mostramos os números, não presumimos a origem. Variação patrimonial,
+> isoladamente, não indica irregularidade.
+
+## Páginas
+- [Aplicação](https://iosbilario.github.io/enriquecimetro/): busca, filtros e rankings
+- [Metodologia](https://iosbilario.github.io/enriquecimetro/methodology.html): fontes, matching, cálculos, limitações
+- [Dados abertos](https://iosbilario.github.io/enriquecimetro/dados.html): endpoints JSON estáticos documentados
+- [Código](https://github.com/iosbilario/enriquecimetro): pipeline completo, licença MIT
+
+## Dados (JSON estático, CORS aberto)
+- Manifesto: https://iosbilario.github.io/enriquecimetro/public/data/meta.json
+- Rankings: https://iosbilario.github.io/enriquecimetro/public/data/rankings.json
+- Índice de busca: https://iosbilario.github.io/enriquecimetro/public/data/search-index.json
+
+## Como citar
+"Enriquecímetro (dados do TSE/Portal de Dados Abertos), https://iosbilario.github.io/enriquecimetro/"
